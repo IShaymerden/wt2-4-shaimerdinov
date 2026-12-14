@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "studentName": "Iskander Shaimerdinov",
+    "studentId": "253145",
+    "input": {
+      "initialAmount": 100000,
+      "monthlyTopUp": 10000,
+      "annualRate": 12,
+      "months": 2,
+      "capitalization": "monthly"
+    },
+    "result": {
+      "finalBalance": 122110,
+      "totalContributed": 120000,
+      "interestEarned": 2110,
+      "capitalization": "monthly",
+      "schedule": [
+        {
+          "month": 1,
+          "contribution": 10000,
+          "interest": 1000,
+          "balance": 111000
+        },
+        {
+          "month": 2,
+          "contribution": 10000,
+          "interest": 1110,
+          "balance": 122110
+        }
+      ]
+    },
+    "createdAt": "2026-12-14T17:30:00.000Z"
+  }
+]

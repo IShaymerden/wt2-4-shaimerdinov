@@ -22,7 +22,7 @@ const {
 const PORT = process.env.PORT || 3000;
 
 const STUDENT_NAME = "Iskander Shaimerdinov";
-const STUDENT_ID = "YOUR_STUDENT_ID";
+const STUDENT_ID = "253145";
 
 const publicDir = path.join(__dirname, "public");
 
